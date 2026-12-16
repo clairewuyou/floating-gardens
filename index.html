@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Floating Gardens — Front-yard Farms of Brooklyn</title>
+<meta name="description" content="Interactive map of front-yard farms in Brooklyn, NY. Click a marker to view photos.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="map-page">
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-leaf" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M17.5 2.5C9 3.5 4.5 9 4.5 15.5c0 1.8.4 3.4 1.1 4.9l2-2c-.4-1.2-.6-2.5-.6-3.9 0-5.4 4-9.6 10.5-11.1-1.2 6.3-4.9 10.6-9.9 12.4l1.7 1.7c5.9-1.3 9.6-7.2 8.2-15.9z"/></svg>
+    <div>
+      <h1>Floating Gardens</h1>
+      <p>Front-yard Farms of Brooklyn, New York</p>
+    </div>
+  </div>
+</header>
+<main class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-head">
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.8l-.3-.3a6.5 6.5 0 1 0-.7.7l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
+        <input id="filter" type="text" placeholder="Filter by address…" aria-label="Filter locations by address">
+      </label>
+    </div>
+    <ul class="loc-list" id="loc-list">
+      <li>
+        <button class="loc-item" data-slug="210-east-7th-street">
+          <img src="photos/210-east-7th-street/thumbs/img-5041.jpg" alt="Front-yard farm at 210 East 7th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">210 East 7th Street</span>
+            <span class="loc-count">6 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="214-east-7th-street">
+          <img src="photos/214-east-7th-street/thumbs/img-5038.jpg" alt="Front-yard farm at 214 East 7th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">214 East 7th Street</span>
+            <span class="loc-count">3 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="305-east-7th-street">
+          <img src="photos/305-east-7th-street/thumbs/img-5110.jpg" alt="Front-yard farm at 305 East 7th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">305 East 7th Street</span>
+            <span class="loc-count">3 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="312-east-7th-street">
+          <img src="photos/312-east-7th-street/thumbs/img-5106.jpg" alt="Front-yard farm at 312 East 7th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">312 East 7th Street</span>
+            <span class="loc-count">4 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="324-east-8th-street">
+          <img src="photos/324-east-8th-street/thumbs/img-5049.jpg" alt="Front-yard farm at 324 East 8th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">324 East 8th Street</span>
+            <span class="loc-count">3 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="328-east-8th-street">
+          <img src="photos/328-east-8th-street/thumbs/img-5053.jpg" alt="Front-yard farm at 328 East 8th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">328 East 8th Street</span>
+            <span class="loc-count">7 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="338-east-8th-street">
+          <img src="photos/338-east-8th-street/thumbs/img-5061.jpg" alt="Front-yard farm at 338 East 8th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">338 East 8th Street</span>
+            <span class="loc-count">3 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="387-east-8th-street">
+          <img src="photos/387-east-8th-street/thumbs/img-5068.jpg" alt="Front-yard farm at 387 East 8th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">387 East 8th Street</span>
+            <span class="loc-count">3 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="390-east-8th-street">
+          <img src="photos/390-east-8th-street/thumbs/img-5065.jpg" alt="Front-yard farm at 390 East 8th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">390 East 8th Street</span>
+            <span class="loc-count">2 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="402-east-8th-street">
+          <img src="photos/402-east-8th-street/thumbs/img-5072.jpg" alt="Front-yard farm at 402 East 8th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">402 East 8th Street</span>
+            <span class="loc-count">2 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="406-east-8th-street">
+          <img src="photos/406-east-8th-street/thumbs/img-5075.jpg" alt="Front-yard farm at 406 East 8th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">406 East 8th Street</span>
+            <span class="loc-count">2 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="440-east-8th-street">
+          <img src="photos/440-east-8th-street/thumbs/img-5078.jpg" alt="Front-yard farm at 440 East 8th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">440 East 8th Street</span>
+            <span class="loc-count">5 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="466-east-7th-street">
+          <img src="photos/466-east-7th-street/thumbs/img-5100.jpg" alt="Front-yard farm at 466 East 7th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">466 East 7th Street</span>
+            <span class="loc-count">4 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="470-east-7th-street">
+          <img src="photos/470-east-7th-street/thumbs/img-5104.jpg" alt="Front-yard farm at 470 East 7th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">470 East 7th Street</span>
+            <span class="loc-count">2 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="478-east-7th-street">
+          <img src="photos/478-east-7th-street/thumbs/img-5097.jpg" alt="Front-yard farm at 478 East 7th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">478 East 7th Street</span>
+            <span class="loc-count">3 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+      <li>
+        <button class="loc-item" data-slug="482-east-7th-street">
+          <img src="photos/482-east-7th-street/thumbs/img-5091.jpg" alt="Front-yard farm at 482 East 7th Street" loading="lazy">
+          <span class="loc-meta">
+            <span class="loc-addr">482 East 7th Street</span>
+            <span class="loc-count">6 photos</span>
+          </span>
+          <span class="loc-arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+    </ul>
+    <p class="sidebar-foot">Photographs and locations in Brooklyn, NY.<br>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
+  </aside>
+  <section class="map-wrap" aria-label="Map of front-yard farms">
+    <div id="map"></div>
+  </section>
+</main>
+<script src="assets/vendor/leaflet.js"></script>
+<script src="assets/locations.js"></script>
+<script src="assets/area.js"></script>
+<script src="assets/streets.js"></script>
+<script src="assets/map.js"></script>
+</body>
+</html>

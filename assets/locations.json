@@ -1,0 +1,510 @@
+[
+  {
+    "slug": "210-east-7th-street",
+    "address": "210 East 7th Street",
+    "full_address": "210 East 7th Street, Brooklyn, NY, USA",
+    "lat": 40.6468416,
+    "lon": -73.9736138,
+    "name": "Front-yard farm — 210 East 7th Street",
+    "photos": [
+      {
+        "src": "photos/210-east-7th-street/img-5041.jpg",
+        "thumb": "photos/210-east-7th-street/thumbs/img-5041.jpg",
+        "category": "overview",
+        "name": "IMG_5041"
+      },
+      {
+        "src": "photos/210-east-7th-street/img-5042.jpg",
+        "thumb": "photos/210-east-7th-street/thumbs/img-5042.jpg",
+        "category": "plants",
+        "name": "IMG_5042"
+      },
+      {
+        "src": "photos/210-east-7th-street/img-5043.jpg",
+        "thumb": "photos/210-east-7th-street/thumbs/img-5043.jpg",
+        "category": "plants",
+        "name": "IMG_5043"
+      },
+      {
+        "src": "photos/210-east-7th-street/img-5044.jpg",
+        "thumb": "photos/210-east-7th-street/thumbs/img-5044.jpg",
+        "category": "plants",
+        "name": "IMG_5044"
+      },
+      {
+        "src": "photos/210-east-7th-street/img-5046.jpg",
+        "thumb": "photos/210-east-7th-street/thumbs/img-5046.jpg",
+        "category": "plants",
+        "name": "IMG_5046"
+      },
+      {
+        "src": "photos/210-east-7th-street/img-5045.jpg",
+        "thumb": "photos/210-east-7th-street/thumbs/img-5045.jpg",
+        "category": "tools",
+        "name": "IMG_5045"
+      }
+    ]
+  },
+  {
+    "slug": "214-east-7th-street",
+    "address": "214 East 7th Street",
+    "full_address": "214 East 7th Street, Brooklyn, NY, USA",
+    "lat": 40.6467663,
+    "lon": -73.9735844,
+    "name": "Front-yard farm — 214 East 7th Street",
+    "photos": [
+      {
+        "src": "photos/214-east-7th-street/img-5038.jpg",
+        "thumb": "photos/214-east-7th-street/thumbs/img-5038.jpg",
+        "category": "overview",
+        "name": "IMG_5038"
+      },
+      {
+        "src": "photos/214-east-7th-street/img-5039.jpg",
+        "thumb": "photos/214-east-7th-street/thumbs/img-5039.jpg",
+        "category": "plants",
+        "name": "IMG_5039"
+      },
+      {
+        "src": "photos/214-east-7th-street/img-5040.jpg",
+        "thumb": "photos/214-east-7th-street/thumbs/img-5040.jpg",
+        "category": "plants",
+        "name": "IMG_5040"
+      }
+    ]
+  },
+  {
+    "slug": "305-east-7th-street",
+    "address": "305 East 7th Street",
+    "full_address": "305 East 7th Street, Brooklyn, NY, USA",
+    "lat": 40.644547,
+    "lon": -73.9726195,
+    "name": "Front-yard farm — 305 East 7th Street",
+    "photos": [
+      {
+        "src": "photos/305-east-7th-street/img-5110.jpg",
+        "thumb": "photos/305-east-7th-street/thumbs/img-5110.jpg",
+        "category": "overview",
+        "name": "IMG_5110"
+      },
+      {
+        "src": "photos/305-east-7th-street/img-5111-2.jpg",
+        "thumb": "photos/305-east-7th-street/thumbs/img-5111-2.jpg",
+        "category": "plants",
+        "name": "IMG_5111 2"
+      },
+      {
+        "src": "photos/305-east-7th-street/img-5112.jpg",
+        "thumb": "photos/305-east-7th-street/thumbs/img-5112.jpg",
+        "category": "plants",
+        "name": "IMG_5112"
+      }
+    ]
+  },
+  {
+    "slug": "312-east-7th-street",
+    "address": "312 East 7th Street",
+    "full_address": "312 East 7th Street, Brooklyn, NY, USA",
+    "lat": 40.6443592,
+    "lon": -73.9731824,
+    "name": "Front-yard farm — 312 East 7th Street",
+    "photos": [
+      {
+        "src": "photos/312-east-7th-street/img-5106.jpg",
+        "thumb": "photos/312-east-7th-street/thumbs/img-5106.jpg",
+        "category": "overview",
+        "name": "IMG_5106"
+      },
+      {
+        "src": "photos/312-east-7th-street/img-5107.jpg",
+        "thumb": "photos/312-east-7th-street/thumbs/img-5107.jpg",
+        "category": "plants",
+        "name": "IMG_5107"
+      },
+      {
+        "src": "photos/312-east-7th-street/img-5108-2.jpg",
+        "thumb": "photos/312-east-7th-street/thumbs/img-5108-2.jpg",
+        "category": "plants",
+        "name": "IMG_5108 2"
+      },
+      {
+        "src": "photos/312-east-7th-street/img-5109.jpg",
+        "thumb": "photos/312-east-7th-street/thumbs/img-5109.jpg",
+        "category": "plants",
+        "name": "IMG_5109"
+      }
+    ]
+  },
+  {
+    "slug": "324-east-8th-street",
+    "address": "324 East 8th Street",
+    "full_address": "324 East 8th Street, Brooklyn, NY, USA",
+    "lat": 40.6421086,
+    "lon": -73.971606,
+    "name": "Front-yard farm — 324 East 8th Street",
+    "photos": [
+      {
+        "src": "photos/324-east-8th-street/img-5049.jpg",
+        "thumb": "photos/324-east-8th-street/thumbs/img-5049.jpg",
+        "category": "overview",
+        "name": "IMG_5049"
+      },
+      {
+        "src": "photos/324-east-8th-street/img-5050.jpg",
+        "thumb": "photos/324-east-8th-street/thumbs/img-5050.jpg",
+        "category": "overview",
+        "name": "IMG_5050"
+      },
+      {
+        "src": "photos/324-east-8th-street/img-5051-2.jpg",
+        "thumb": "photos/324-east-8th-street/thumbs/img-5051-2.jpg",
+        "category": "overview",
+        "name": "IMG_5051 2"
+      }
+    ]
+  },
+  {
+    "slug": "328-east-8th-street",
+    "address": "328 East 8th Street",
+    "full_address": "328 East 8th Street, Brooklyn, NY, USA",
+    "lat": 40.6419953,
+    "lon": -73.9715841,
+    "name": "Front-yard farm — 328 East 8th Street",
+    "photos": [
+      {
+        "src": "photos/328-east-8th-street/img-5053.jpg",
+        "thumb": "photos/328-east-8th-street/thumbs/img-5053.jpg",
+        "category": "overview",
+        "name": "IMG_5053"
+      },
+      {
+        "src": "photos/328-east-8th-street/img-5054.jpg",
+        "thumb": "photos/328-east-8th-street/thumbs/img-5054.jpg",
+        "category": "overview",
+        "name": "IMG_5054"
+      },
+      {
+        "src": "photos/328-east-8th-street/img-5055-2.jpg",
+        "thumb": "photos/328-east-8th-street/thumbs/img-5055-2.jpg",
+        "category": "overview",
+        "name": "IMG_5055 2"
+      },
+      {
+        "src": "photos/328-east-8th-street/img-5056.jpg",
+        "thumb": "photos/328-east-8th-street/thumbs/img-5056.jpg",
+        "category": "overview",
+        "name": "IMG_5056"
+      },
+      {
+        "src": "photos/328-east-8th-street/img-5057-2.jpg",
+        "thumb": "photos/328-east-8th-street/thumbs/img-5057-2.jpg",
+        "category": "overview",
+        "name": "IMG_5057 2"
+      },
+      {
+        "src": "photos/328-east-8th-street/img-5058.jpg",
+        "thumb": "photos/328-east-8th-street/thumbs/img-5058.jpg",
+        "category": "overview",
+        "name": "IMG_5058"
+      },
+      {
+        "src": "photos/328-east-8th-street/img-5059.jpg",
+        "thumb": "photos/328-east-8th-street/thumbs/img-5059.jpg",
+        "category": "overview",
+        "name": "IMG_5059"
+      }
+    ]
+  },
+  {
+    "slug": "338-east-8th-street",
+    "address": "338 East 8th Street",
+    "full_address": "338 East 8th Street, Brooklyn, NY, USA",
+    "lat": 40.6417908,
+    "lon": -73.9715692,
+    "name": "Front-yard farm — 338 East 8th Street",
+    "photos": [
+      {
+        "src": "photos/338-east-8th-street/img-5061.jpg",
+        "thumb": "photos/338-east-8th-street/thumbs/img-5061.jpg",
+        "category": "overview",
+        "name": "IMG_5061"
+      },
+      {
+        "src": "photos/338-east-8th-street/img-5062.jpg",
+        "thumb": "photos/338-east-8th-street/thumbs/img-5062.jpg",
+        "category": "overview",
+        "name": "IMG_5062"
+      },
+      {
+        "src": "photos/338-east-8th-street/img-5063.jpg",
+        "thumb": "photos/338-east-8th-street/thumbs/img-5063.jpg",
+        "category": "overview",
+        "name": "IMG_5063"
+      }
+    ]
+  },
+  {
+    "slug": "387-east-8th-street",
+    "address": "387 East 8th Street",
+    "full_address": "387 East 8th Street, Brooklyn, NY, USA",
+    "lat": 40.6404771,
+    "lon": -73.9708303,
+    "name": "Front-yard farm — 387 East 8th Street",
+    "photos": [
+      {
+        "src": "photos/387-east-8th-street/img-5068.jpg",
+        "thumb": "photos/387-east-8th-street/thumbs/img-5068.jpg",
+        "category": "overview",
+        "name": "IMG_5068"
+      },
+      {
+        "src": "photos/387-east-8th-street/img-5069-2.jpg",
+        "thumb": "photos/387-east-8th-street/thumbs/img-5069-2.jpg",
+        "category": "overview",
+        "name": "IMG_5069 2"
+      },
+      {
+        "src": "photos/387-east-8th-street/img-5070.jpg",
+        "thumb": "photos/387-east-8th-street/thumbs/img-5070.jpg",
+        "category": "overview",
+        "name": "IMG_5070"
+      }
+    ]
+  },
+  {
+    "slug": "390-east-8th-street",
+    "address": "390 East 8th Street",
+    "full_address": "390 East 8th Street, Brooklyn, NY, USA",
+    "lat": 40.6404565,
+    "lon": -73.9713274,
+    "name": "Front-yard farm — 390 East 8th Street",
+    "photos": [
+      {
+        "src": "photos/390-east-8th-street/img-5065.jpg",
+        "thumb": "photos/390-east-8th-street/thumbs/img-5065.jpg",
+        "category": "overview",
+        "name": "IMG_5065"
+      },
+      {
+        "src": "photos/390-east-8th-street/img-5066.jpg",
+        "thumb": "photos/390-east-8th-street/thumbs/img-5066.jpg",
+        "category": "overview",
+        "name": "IMG_5066"
+      }
+    ]
+  },
+  {
+    "slug": "402-east-8th-street",
+    "address": "402 East 8th Street",
+    "full_address": "402 East 8th Street, Brooklyn, NY, USA",
+    "lat": 40.6401316,
+    "lon": -73.9712865,
+    "name": "Front-yard farm — 402 East 8th Street",
+    "photos": [
+      {
+        "src": "photos/402-east-8th-street/img-5072.jpg",
+        "thumb": "photos/402-east-8th-street/thumbs/img-5072.jpg",
+        "category": "overview",
+        "name": "IMG_5072"
+      },
+      {
+        "src": "photos/402-east-8th-street/img-5073-3.jpg",
+        "thumb": "photos/402-east-8th-street/thumbs/img-5073-3.jpg",
+        "category": "plants",
+        "name": "IMG_5073 3"
+      }
+    ]
+  },
+  {
+    "slug": "406-east-8th-street",
+    "address": "406 East 8th Street",
+    "full_address": "406 East 8th Street, Brooklyn, NY, USA",
+    "lat": 40.6400234,
+    "lon": -73.9712532,
+    "name": "Front-yard farm — 406 East 8th Street",
+    "photos": [
+      {
+        "src": "photos/406-east-8th-street/img-5075.jpg",
+        "thumb": "photos/406-east-8th-street/thumbs/img-5075.jpg",
+        "category": "overview",
+        "name": "IMG_5075"
+      },
+      {
+        "src": "photos/406-east-8th-street/img-5076.jpg",
+        "thumb": "photos/406-east-8th-street/thumbs/img-5076.jpg",
+        "category": "railings",
+        "name": "IMG_5076"
+      }
+    ]
+  },
+  {
+    "slug": "440-east-8th-street",
+    "address": "440 East 8th Street",
+    "full_address": "440 East 8th Street, Brooklyn, NY, USA",
+    "lat": 40.6392033,
+    "lon": -73.9711246,
+    "name": "Front-yard farm — 440 East 8th Street",
+    "photos": [
+      {
+        "src": "photos/440-east-8th-street/img-5078.jpg",
+        "thumb": "photos/440-east-8th-street/thumbs/img-5078.jpg",
+        "category": "overview",
+        "name": "IMG_5078"
+      },
+      {
+        "src": "photos/440-east-8th-street/img-5079.jpg",
+        "thumb": "photos/440-east-8th-street/thumbs/img-5079.jpg",
+        "category": "overview",
+        "name": "IMG_5079"
+      },
+      {
+        "src": "photos/440-east-8th-street/img-5080.jpg",
+        "thumb": "photos/440-east-8th-street/thumbs/img-5080.jpg",
+        "category": "overview",
+        "name": "IMG_5080"
+      },
+      {
+        "src": "photos/440-east-8th-street/img-5081.jpg",
+        "thumb": "photos/440-east-8th-street/thumbs/img-5081.jpg",
+        "category": "overview",
+        "name": "IMG_5081"
+      },
+      {
+        "src": "photos/440-east-8th-street/img-5082.jpg",
+        "thumb": "photos/440-east-8th-street/thumbs/img-5082.jpg",
+        "category": "overview",
+        "name": "IMG_5082"
+      }
+    ]
+  },
+  {
+    "slug": "466-east-7th-street",
+    "address": "466 East 7th Street",
+    "full_address": "466 East 7th Street, Brooklyn, NY, USA",
+    "lat": 40.6403525,
+    "lon": -73.9723851,
+    "name": "Front-yard farm — 466 East 7th Street",
+    "photos": [
+      {
+        "src": "photos/466-east-7th-street/img-5100.jpg",
+        "thumb": "photos/466-east-7th-street/thumbs/img-5100.jpg",
+        "category": "overview",
+        "name": "IMG_5100"
+      },
+      {
+        "src": "photos/466-east-7th-street/img-5102.jpg",
+        "thumb": "photos/466-east-7th-street/thumbs/img-5102.jpg",
+        "category": "plants",
+        "name": "IMG_5102"
+      },
+      {
+        "src": "photos/466-east-7th-street/img-5103.jpg",
+        "thumb": "photos/466-east-7th-street/thumbs/img-5103.jpg",
+        "category": "plants",
+        "name": "IMG_5103"
+      },
+      {
+        "src": "photos/466-east-7th-street/img-5101.jpg",
+        "thumb": "photos/466-east-7th-street/thumbs/img-5101.jpg",
+        "category": "railings",
+        "name": "IMG_5101"
+      }
+    ]
+  },
+  {
+    "slug": "470-east-7th-street",
+    "address": "470 East 7th Street",
+    "full_address": "470 East 7th Street, Brooklyn, NY, USA",
+    "lat": 40.6402648,
+    "lon": -73.9723563,
+    "name": "Front-yard farm — 470 East 7th Street",
+    "photos": [
+      {
+        "src": "photos/470-east-7th-street/img-5104.jpg",
+        "thumb": "photos/470-east-7th-street/thumbs/img-5104.jpg",
+        "category": "overview",
+        "name": "IMG_5104"
+      },
+      {
+        "src": "photos/470-east-7th-street/img-5105.jpg",
+        "thumb": "photos/470-east-7th-street/thumbs/img-5105.jpg",
+        "category": "overview",
+        "name": "IMG_5105"
+      }
+    ]
+  },
+  {
+    "slug": "478-east-7th-street",
+    "address": "478 East 7th Street",
+    "full_address": "478 East 7th Street, Brooklyn, NY, USA",
+    "lat": 40.6400843,
+    "lon": -73.9723345,
+    "name": "Front-yard farm — 478 East 7th Street",
+    "photos": [
+      {
+        "src": "photos/478-east-7th-street/img-5097.jpg",
+        "thumb": "photos/478-east-7th-street/thumbs/img-5097.jpg",
+        "category": "overview",
+        "name": "IMG_5097"
+      },
+      {
+        "src": "photos/478-east-7th-street/img-5098.jpg",
+        "thumb": "photos/478-east-7th-street/thumbs/img-5098.jpg",
+        "category": "plants",
+        "name": "IMG_5098"
+      },
+      {
+        "src": "photos/478-east-7th-street/img-5099.jpg",
+        "thumb": "photos/478-east-7th-street/thumbs/img-5099.jpg",
+        "category": "plants",
+        "name": "IMG_5099"
+      }
+    ]
+  },
+  {
+    "slug": "482-east-7th-street",
+    "address": "482 East 7th Street",
+    "full_address": "482 East 7th Street, Brooklyn, NY, USA",
+    "lat": 40.6399923,
+    "lon": -73.9723181,
+    "name": "Front-yard farm — 482 East 7th Street",
+    "photos": [
+      {
+        "src": "photos/482-east-7th-street/img-5091.jpg",
+        "thumb": "photos/482-east-7th-street/thumbs/img-5091.jpg",
+        "category": "overview",
+        "name": "IMG_5091"
+      },
+      {
+        "src": "photos/482-east-7th-street/img-5093.jpg",
+        "thumb": "photos/482-east-7th-street/thumbs/img-5093.jpg",
+        "category": "plants",
+        "name": "IMG_5093"
+      },
+      {
+        "src": "photos/482-east-7th-street/img-5094.jpg",
+        "thumb": "photos/482-east-7th-street/thumbs/img-5094.jpg",
+        "category": "plants",
+        "name": "IMG_5094"
+      },
+      {
+        "src": "photos/482-east-7th-street/img-5095.jpg",
+        "thumb": "photos/482-east-7th-street/thumbs/img-5095.jpg",
+        "category": "plants",
+        "name": "IMG_5095"
+      },
+      {
+        "src": "photos/482-east-7th-street/img-5096.jpg",
+        "thumb": "photos/482-east-7th-street/thumbs/img-5096.jpg",
+        "category": "plants",
+        "name": "IMG_5096"
+      },
+      {
+        "src": "photos/482-east-7th-street/img-5092.jpg",
+        "thumb": "photos/482-east-7th-street/thumbs/img-5092.jpg",
+        "category": "railings",
+        "name": "IMG_5092"
+      }
+    ]
+  }
+]
